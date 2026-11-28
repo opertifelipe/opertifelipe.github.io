@@ -37,7 +37,7 @@ const socialImage = new URL(image, Astro.site);
     <meta name="twitter:card" content="summary_large_image" />
     <title>{pageTitle}</title>
   </head>
-  <body>
+  <body class:list={{ 'page-home': Astro.url.pathname === '/' }}>
     <a class="skip-link" href="#content">Skip to content</a>
     <div class="site-shell">
       <SiteNavigation />

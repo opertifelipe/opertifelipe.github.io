@@ -113,6 +113,7 @@ a {
 
 .site-nav {
   display: flex;
+  justify-content: center;
   gap: clamp(1rem, 3vw, 2rem);
   padding: 1rem 0;
   overflow-x: auto;
@@ -168,17 +169,35 @@ ol {
   margin-top: 0;
 }
 
+body.page-home {
+  height: 100dvh;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.page-home .site-shell {
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr);
+  height: 100%;
+  min-height: 0;
+}
+
+.page-home .site-content {
+  display: grid;
+  min-height: 0;
+  padding: 0;
+}
+
 .home-hero {
   display: grid;
   justify-items: center;
-  min-height: 52vh;
-  padding-top: clamp(3rem, 8vw, 6rem);
+  min-height: 0;
   align-content: center;
   text-align: center;
 }
 
 .home-hero img {
-  width: clamp(9rem, 20vw, 15rem);
+  width: min(25dvh, clamp(9rem, 20vw, 15rem));
   aspect-ratio: 1;
   margin-bottom: 1.75rem;
   border-radius: 50%;
@@ -395,10 +414,6 @@ ol {
 
   .site-content {
     padding: 2rem 0 3rem;
-  }
-
-  .home-hero {
-    min-height: 58vh;
   }
 
   .document--about > p:first-of-type {

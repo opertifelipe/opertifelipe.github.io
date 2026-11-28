@@ -2,7 +2,7 @@
 
 Felipe Operti's personal website, built with Astro and published on GitHub Pages.
 
-The site uses separate pages for Home, About, CV, Projects and Contacts, connected by a shared navigation. Projects have an index with image previews and title search, plus individual detail pages.
+The site uses separate pages for Home, About, Projects and Contacts, connected by a shared navigation. About includes professional experience and a CV download. Projects have an index with image previews and title search, plus individual detail pages.
 
 ## Local development
 
@@ -24,7 +24,7 @@ npm run preview
 
 Content lives under `src/data` and is divided into two Astro collections:
 
-- `pages`: About, Contacts and CV;
+- `pages`: About and Contacts;
 - `projects`: one `README.md` for each project.
 
 ### Adding a project
@@ -69,7 +69,7 @@ Projects automatically appear on the Projects page, are ordered by publication d
 npm run cv:pdf
 ~~~
 
-The command writes the PDF to `public/Felipe_Operti_CV.pdf`. Run it before committing the CV, then commit both the LaTeX source and the generated PDF. The deployment workflow publishes the committed PDF at `/Felipe_Operti_CV.pdf`, linked from the CV page. The LaTeX source remains visible on GitHub.
+The command writes the PDF to `public/Felipe_Operti_CV.pdf`. Run it before committing the CV, then commit both the LaTeX source and the generated PDF. The deployment workflow publishes the committed PDF at `/Felipe_Operti_CV.pdf`, linked from the About page. The LaTeX source remains visible on GitHub.
 
 ## Deployment
 

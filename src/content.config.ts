@@ -4,7 +4,7 @@ import { z } from 'astro/zod';
 
 const pages = defineCollection({
   loader: glob({
-    pattern: ['about.md', 'contacts.md', 'cv/README.md'],
+    pattern: ['about.md', 'contacts.md'],
     base: './src/data',
   }),
   schema: z.object({
