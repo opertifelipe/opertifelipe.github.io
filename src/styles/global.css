@@ -150,6 +150,7 @@ h3 {
 h1 {
   margin: 0 0 1rem;
   font-size: clamp(2.4rem, 8vw, 5.25rem);
+  text-align: center;
 }
 
 h2 {
@@ -228,6 +229,7 @@ body.page-home {
 
 .page-heading {
   margin-bottom: clamp(2.5rem, 6vw, 4rem);
+  text-align: center;
 }
 
 .collection-search > label {
@@ -351,7 +353,7 @@ body.page-home {
 
 .document .product-logo {
   width: min(100%, 30rem);
-  margin: 0 0 2rem;
+  margin: 0 auto 2rem;
   border: 0;
 }
 
@@ -370,6 +372,15 @@ body.page-home {
 .document--about > p:first-of-type img {
   width: 100%;
   margin: 0;
+}
+
+.document--contacts {
+  text-align: center;
+}
+
+.document--contacts ul {
+  padding: 0;
+  list-style: none;
 }
 
 .document pre {
